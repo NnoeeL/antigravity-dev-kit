@@ -1,0 +1,18 @@
+{
+  "name": "farrel-dev-kit",
+  "displayName": "Farrel Dev Kit (RTK Token Killer, Ponytail & Full-Stack AI Suite)",
+  "version": "2.0.0",
+  "description": "Open-source Antigravity & Gemini Desktop plugin by Muhammad Farrel (@NnoeeL): Cross-Platform Token Killer CLI (60-90% token savings + telemetry), Ponytail Senior Discipline (YAGNI/Anti-Bloat), Project Doctor, PRD Contradiction Auditor, Dual-AI (Groq + Gemini Failover), WhatsApp Bot 2-Layer Guardrails, Local MediaPipe MV3 Kit, and Showcase README Generator.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Muhammad Farrel (Noel)",
+    "url": "https://nnoel.my.id"
+  },
+  "homepage": "https://nnoel.my.id",
+  "repository": "https://github.com/NnoeeL/antigravity-dev-kit",
+  "suggestedPrompts": [
+    "Audit projek ini pakai Project Doctor & Ponytail: cek bug, bloat, konflik file, dan saran fitur",
+    "Buatin README.md showcase yang super keren, lengkap dengan badge, diagram mermaid, dan panduan setup",
+    "Buatin fitur AI / Bot WhatsApp CS usaha dengan 2-layer guardrails dan Dual AI (Groq + fallback Gemini)"
+  ]
+}

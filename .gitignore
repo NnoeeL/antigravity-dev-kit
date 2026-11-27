@@ -1,0 +1,6 @@
+# Ignore scratch or OS temp files
+.DS_Store
+Thumbs.db
+*.log
+scratch/
+node_modules/
