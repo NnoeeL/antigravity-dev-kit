@@ -2,7 +2,7 @@
 
 <img src="./assets/logo.svg" alt="Antigravity Dev Kit Logo" width="100" height="100" />
 
-# Antigravity Dev Kit (`farrel-dev-kit` v2.0)
+# Antigravity Dev Kit
 
 **Open-source plugin and engineering skills for Google Antigravity, Gemini Desktop, and AI coding agents.**  
 Terminal Token Killer (RTK) • Ponytail Anti-Bloat Discipline • Project Doctor • Dual-AI Failover • Local MediaPipe MV3
