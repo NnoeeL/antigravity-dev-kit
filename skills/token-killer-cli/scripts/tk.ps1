@@ -107,8 +107,8 @@ switch ($Mode) {
         $rawTok = Estimate-Tokens $clean
         $lines = $clean -split "`r?`n" | Where-Object { $_.Trim() -ne "" }
 
-        $passLines = @($lines | Where-Object { $_ -match "(?i)\b(pass|passed|ok|✓|✔)\b" -and $_ -notmatch "(?i)\b(fail|failed|error)\b" })
-        $failLines = @($lines | Where-Object { $_ -match "(?i)\b(fail|failed|error|exception|assert|✕|×|✗)\b" })
+        $passLines = @($lines | Where-Object { $_ -match "(?i)\b(pass|passed|ok||)\b" -and $_ -notmatch "(?i)\b(fail|failed|error)\b" })
+        $failLines = @($lines | Where-Object { $_ -match "(?i)\b(fail|failed|error|exception|assert||×|)\b" })
         $summaryLines = @($lines | Select-Object -Last 12)
 
         $out = New-Object System.Collections.Generic.List[string]
@@ -184,7 +184,7 @@ switch ($Mode) {
         $s = Get-Content $StatsFile -Raw | ConvertFrom-Json
         $pct = if ($s.rawTokens -gt 0) { [math]::Round(($s.savedTokens / [double]$s.rawTokens) * 100, 1) } else { 0 }
         Write-Output "=============================================="
-        Write-Output " ✂️  TOKEN KILLER (tk.ps1) EFFICIENCY GAIN"
+        Write-Output "   TOKEN KILLER (tk.ps1) EFFICIENCY GAIN"
         Write-Output "=============================================="
         Write-Output (" Commands Compressed : {0}" -f $s.totalRuns)
         Write-Output (" Raw Tokens          : ~{0:N0}" -f $s.rawTokens)

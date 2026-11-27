@@ -103,7 +103,7 @@ if (hasFile('manifest.webmanifest') || hasFile('sw.js')) stacks.push('PWA');
 if (hasFile('public/manifest.json')) stacks.push('Chrome Extension MV3');
 
 console.log('====================================================');
-console.log(` 🩺 PROJECT DOCTOR REPORT: ${path.basename(targetDir)}`);
+console.log(`  PROJECT DOCTOR REPORT: ${path.basename(targetDir)}`);
 console.log('====================================================');
 console.log(` Path          : ${targetDir}`);
 console.log(` Detected Stack: ${stacks.length ? stacks.join(' + ') : 'Generic / Plain Files'}`);
@@ -122,16 +122,16 @@ if (hasFile('composer.json') && !hasFile('vendor')) {
   setupNotes.push('Missing vendor/ -> run: composer install (or use UI-Only Preview mode)');
 }
 
-console.log(` [1] Setup & Env Checks       : ${setupNotes.length === 0 ? '✅ OK' : `⚠️  ${setupNotes.length} issue(s)`}`);
+console.log(` [1] Setup & Env Checks       : ${setupNotes.length === 0 ? ' OK' : `  ${setupNotes.length} issue(s)`}`);
 for (const n of setupNotes) console.log(`     - ${n}`);
 
-console.log(` [2] Cloud Sync Conflicts     : ${conflictFiles.length === 0 ? '✅ Clean (0 conflict files)' : `⚠️  ${conflictFiles.length} duplicate file(s)`}`);
+console.log(` [2] Cloud Sync Conflicts     : ${conflictFiles.length === 0 ? ' Clean (0 conflict files)' : `  ${conflictFiles.length} duplicate file(s)`}`);
 for (const c of conflictFiles) console.log(`     - ${c}`);
 
-console.log(` [3] Python Module Shadowing  : ${shadowFiles.length === 0 ? '✅ Clean' : `❌ ${shadowFiles.length} shadowing file(s) found!`}`);
+console.log(` [3] Python Module Shadowing  : ${shadowFiles.length === 0 ? ' Clean' : ` ${shadowFiles.length} shadowing file(s) found!`}`);
 for (const s of shadowFiles) console.log(`     - ${s} (shadows Python built-in module, rename it!)`);
 
-console.log(` [4] Hardcoded API Key Scan   : ${secretLeaks.length === 0 ? '✅ Clean' : `❌ ${secretLeaks.length} potential leaked key(s)!`}`);
+console.log(` [4] Hardcoded API Key Scan   : ${secretLeaks.length === 0 ? ' Clean' : ` ${secretLeaks.length} potential leaked key(s)!`}`);
 for (const l of secretLeaks) console.log(`     - ${l}`);
 
 console.log('====================================================');

@@ -113,7 +113,7 @@ function runLOOCV(k = 3) {
 }
 
 console.log('==========================================================');
-console.log(' 🤟 KNN HAND-SIGN DATASET AUDIT & LOOCV REPORT');
+console.log('  KNN HAND-SIGN DATASET AUDIT & LOOCV REPORT');
 console.log('==========================================================');
 console.log(` Dataset File     : ${datasetPath}`);
 console.log(` Total Samples    : ${samples.length} (${validSamples.length} valid, ${corruptSamples.length} corrupt)`);

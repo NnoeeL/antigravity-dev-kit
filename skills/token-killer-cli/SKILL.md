@@ -50,7 +50,7 @@ powershell -ExecutionPolicy Bypass -File "$HOME\.gemini\config\plugins\farrel-de
 
 Even when calling raw shell commands directly, always apply these token-saving rewrites:
 
-| Task | ❌ Verbose (Never Run) | ✅ Token-Killer Rewrite (Saves 70%–90%) |
+| Task |  Verbose (Never Run) |  Token-Killer Rewrite (Saves 70%–90%) |
 | :--- | :--- | :--- |
 | **Git Status** | `git status` | `git status -sb` |
 | **Git Diff** | `git diff` | `git diff --stat` then `git diff -U2 -- <file>` |

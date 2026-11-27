@@ -59,7 +59,7 @@ export function checkGuardrails(userId, rawText, config) {
     return {
       action: 'reply',
       reason: 'max-length',
-      text: `Maaf kak, pesan terlalu panjang (maksimal ${maxLen} karakter). Mohon tulis pertanyaan seputar layanan *${config.businessName}* secara singkat ya 😊`,
+      text: `Maaf kak, pesan terlalu panjang (maksimal ${maxLen} karakter). Mohon tulis pertanyaan seputar layanan *${config.businessName}* secara singkat ya `,
     };
   }
 
