@@ -8,53 +8,54 @@
 > *60%–90% Terminal Token Killer (RTK) • Ponytail Anti-Bloat Discipline • Project Doctor • Dual-AI Failover • Local MediaPipe MV3*
 
 [![Antigravity Plugin](https://img.shields.io/badge/Antigravity-Plugin%20v2.0.0-38bdf8?style=for-the-badge&logo=google&logoColor=white)](customization://farrel-dev-kit)
-[![Skills Bundled](https://img.shields.io/badge/Bundled%20Skills-8%20Modules-34d399?style=for-the-badge)](#-daftar-lengkap-8-skill--tools-bawaan)
-[![Token Savings](https://img.shields.io/badge/Token%20Killer-60%25--90%25%20Saved-a78bfa?style=for-the-badge)](#1--token-killer-cli--kompresor-token-terminal-6090-ala-rtk)
-[![Cross Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#-instalasi-1-klik-untuk-semua-orang)
+[![Skills Bundled](https://img.shields.io/badge/Bundled%20Skills-8%20Modules-34d399?style=for-the-badge)](#%EF%B8%8F-the-8-bundled-skills--executable-tools)
+[![Token Savings](https://img.shields.io/badge/Token%20Killer-60%25--90%25%20Saved-a78bfa?style=for-the-badge)](#1-%EF%B8%8F-token-killer-cli--6090-terminal-token-compressor-rtk-style)
+[![Cross Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#-1-click-installation)
 [![Author](https://img.shields.io/badge/Author-Muhammad%20Farrel%20(@NnoeeL)-f43f5e?style=for-the-badge&logo=github)](https://github.com/NnoeeL)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](./LICENSE)
 
 <br />
 
-[**🚀 Instalasi 1-Klik**](#-instalasi-1-klik-untuk-semua-orang) •
-[**🧠 Cara Kerja**](#-arsitektur--cara-kerja) •
-[**🛠️ 8 Skill & Scripts**](#-daftar-lengkap-8-skill--tools-bawaan) •
-[**📊 Perbandingan Sebelum vs Sesudah**](#-sebelum-vs-sesudah-pakai-plugin-ini) •
-[**👨‍💻 Author**](#-pengembang--kontribusi)
+[**🚀 1-Click Install**](#-1-click-installation) •
+[**📊 Before vs. After**](#-before-vs-after-using-this-plugin) •
+[**🧠 Architecture**](#-architecture--how-it-works) •
+[**🛠️ 8 Skills & CLI Tools**](#%EF%B8%8F-the-8-bundled-skills--executable-tools) •
+[**👨‍💻 Author**](#-author--contributing)
 
 </div>
 
 ---
 
-## 🌟 Apa Itu `antigravity-dev-kit` (`farrel-dev-kit`)?
+## 🌟 Why `antigravity-dev-kit`?
 
-Saat ngoding bareng AI (*Google Antigravity*, *Gemini Desktop*, *Claude Code*, atau *Cursor*), ada **5 masalah klasik** yang paling sering bikin pusing dan boros kuota:
-1. 💸 **Kuota Token Cepat Habis (*Re-Read Tax*)**: Output terminal seperti `git diff`, `npm install`, atau `Get-ChildItem -Recurse` yang bocor ke `node_modules` memakan ribuan token di setiap giliran chat.
-2. 🤯 **AI Over-Engineering & Asal Tebak**: Saat dikasih prompt singkat (*"benerin yang salah"*, *"ada yang kurang ga"*), AI malah merombak kode secara buta atau menambah abstraksi/library yang tidak perlu.
-3. 🪟 **Error Klasik Windows PowerShell & Cloud Sync**: Perintah `npm` gagal gara-gara `ExecutionPolicy` (`npm.ps1`), file duplikat konflik OneDrive/Google Drive (`*-Legion.*`, `* (1).*`) ikut ter-deploy, atau file `math.py` menimpa modul bawaan Python.
-4. 🔄 **AI Fitur Aplikasi Sering Limit/Timeout**: Integrasi AI tunggal mudah tumbang saat terkena *rate-limit* tanpa adanya fallback otomatis.
-5. 📄 **PRD & Dokumentasi Berantakan**: Celah kontradiksi di `PRD.md` baru ketahuan saat koding sudah setengah jalan, dan `README.md` proyek kurang menarik untuk portofolio.
+During extended AI pair-programming sessions in **Google Antigravity**, **Gemini Desktop**, **Claude Code**, or **Cursor**, developers repeatedly hit **5 costly bottlenecks**:
 
-**`antigravity-dev-kit` (`farrel-dev-kit` v2.0)** menyelesaikan kelima masalah tersebut dalam **1 bundel plugin** yang berisi **Aturan Global Permanen (`AGENTS.md`)**, **8 Skill Spesialis**, **3 CLI Script Otomatis (0-Dependency)**, dan **3 Template Kode Produksi**.
+1. 💸 **Context Window Bloat ("The Re-Read Tax")**: Unfiltered terminal output (`git diff`, `npm install`, recursive directory scans leaking `node_modules/`, or hundreds of passing test lines) stays in conversation history and burns thousands of tokens on every turn.
+2. 🤯 **Over-Engineering & Blind Guessing**: Given a short or casual prompt (*"fix this"*, *"what's missing?"*), default agents often rewrite code blindly or introduce multi-layer wrapper abstractions instead of minimal, standard-library solutions.
+3. 🪟 **Windows PowerShell & Cloud-Sync Traps**: `npm` fails due to PowerShell `ExecutionPolicy` blocking `npm.ps1`, cloud sync creates duplicate conflict files (`*-Legion.*`, `* (1).*`) that accidentally get deployed, or local Python files like `math.py` shadow built-in standard library modules.
+4. 🔄 **Single-Provider AI Downtime**: Apps built against a single LLM endpoint break when hitting free-tier rate limits (`HTTP 429`) or latency spikes.
+5. 📄 **Unverified PRDs & Generic READMEs**: Contradictions inside a `PRD.md` go unnoticed until mid-implementation, and project documentation lacks visual architecture diagrams and cross-platform setup guides.
+
+**`antigravity-dev-kit` (`farrel-dev-kit` v2.0)** solves all five problems in a **single drop-in plugin bundle** featuring **Always-On Global Rules (`AGENTS.md`)**, **8 On-Demand Specialized Skills**, **3 Zero-Dependency CLI Tools**, and **3 Production Code Templates**.
 
 ---
 
-## 📊 Sebelum vs Sesudah Pakai Plugin Ini
+## 📊 Before vs. After Using This Plugin
 
-| Skenario | ❌ Tanpa Plugin (Default AI) | ✅ Dengan `antigravity-dev-kit` v2.0 |
+| Scenario | ❌ Default AI Agent (Without Plugin) | ✅ With `antigravity-dev-kit` v2.0 |
 | :--- | :--- | :--- |
-| **Output Terminal & Git** | Raw output ratusan/ribuan baris membanjiri konteks (*boros 100% token*). | Dipangkas otomatis via **`token-killer-cli` (`tk.ps1` / `tk.sh`)** — **hemat 60%–90% token** + ada statistik `tk stats`! |
-| **Gaya Koding AI** | Suka bikin *wrapper class* berlapis-lapis & tambah dependency berat. | Mengikuti **`ponytail-senior-discipline` (*The Ladder & YAGNI*)** — solusi paling simpel, bersih, & pakai *standard library*. |
-| **Prompt Singkat / Santai** *(misal: "benerin yang salah" / "ada yang perlu ditambahin ga")* | Menebak-nebak atau memberi daftar saran terlalu panjang yang bikin pusing. | Menjalankan **`project-doctor.mjs`**, cek *Active Document*, dan merangkum saran dalam **3 Kategori Rapi**. |
-| **Tes UI Web Full-Stack** *(Laravel + Inertia Vue/React)* | Memaksa install PHP, Composer, & MySQL dulu baru bisa lihat tampilan. | Otomatis membuatkan **Mode Preview UI Statis/Vite** dengan data dummy tanpa perlu database! |
-| **Eksekusi `PRD.md`** | Langsung koding walau ada kontradiksi alur di PRD. | **Audit 6 Titik Kontradiksi PRD** dulu (BYOK vs Server, Guest vs Auth, Edge vs Node) & lapor sebelum ubah kode. |
-| **Integrasi AI & Bot WA** | Pakai 1 provider (gampang limit) & bot WA bisa dijailbreak bahas di luar topik. | **Dual-AI (Groq ~0.4s + Auto-Fallback Gemini)** + **2-Lapis Guardrails Anti-Jailbreak & 0-Token Pre-Filter**. |
+| **Terminal & Git Output** | Raw hundreds/thousands of lines flood the context window (*0% token compression*). | Automatically compressed via **`token-killer-cli` (`tk.ps1` / `tk.sh`)** — **saves 60%–90% tokens** with cumulative `tk stats` telemetry! |
+| **Code Engineering Style** | Builds heavy wrapper classes & installs extra npm/pip packages for trivial tasks. | Enforces **`ponytail-senior-discipline` (*The Ladder & YAGNI*)** — minimal, clean solutions using built-in platform APIs first. |
+| **Short / Casual Prompts** *(e.g., "fix this", "what should I add next?")* | Guesses blindly or dumps an overwhelming wall of text. | Runs **`project-doctor.mjs`**, inspects the *Active Document*, and groups findings into **3 Clean Actionable Categories**. |
+| **UI Preview on Full-Stack Apps** *(Laravel + Inertia Vue/React)* | Forces full PHP, Composer, and MySQL setup just to inspect frontend screens. | Builds a **Standalone Vite UI-Only Preview Harness** powered by mock/dummy data with zero database setup required. |
+| **`PRD.md` Execution** | Starts coding immediately even when the PRD has architectural contradictions. | Runs a **6-Point PRD Contradiction Audit** first (BYOK vs. Server endpoints, Guest vs. Auth, Edge vs. Native Node) and reports before touching code. |
+| **AI & WhatsApp Bots** | Single AI provider (fragile under rate limits) & easily jailbroken off-topic. | **Dual-AI Auto-Failover (Groq ~0.4s Primary + Gemini Fallback)** + **2-Layer Topic Guardrails (0-Token Pre-Filter + Grounded Prompt)**. |
 
 ---
 
-## ⚡ Instalasi 1-Klik (Untuk Semua Orang)
+## ⚡ 1-Click Installation
 
-Plugin ini bisa dipasang secara **Global** (aktif di semua proyek Antigravity kamu) atau **Per-Workspace** (`.agents/`).
+You can install this bundle **Globally** (active across every project in Antigravity / Gemini Desktop) or **Per-Workspace** (`.agents/`).
 
 ### 🪟 Windows (PowerShell)
 ```powershell
@@ -70,25 +71,25 @@ cd antigravity-dev-kit
 chmod +x install.sh && ./install.sh
 ```
 
-> 💡 **Opsi Instalasi ke 1 Folder Proyek Saja (`.agents/`):**  
+> 💡 **Want to install into a single project workspace (`.agents/`) instead?**  
 > - Windows: `powershell -ExecutionPolicy Bypass -File .\install.ps1 -WorkspaceOnly`  
 > - macOS/Linux: `./install.sh --workspace`  
 >
-> 🔗 Setelah terpasang di Antigravity, kamu bisa mengelola (ON/OFF) plugin ini langsung lewat tautan: **[farrel-dev-kit](customization://farrel-dev-kit)**.
+> 🔗 Once installed in Antigravity, manage or toggle the plugin live at: **[farrel-dev-kit](customization://farrel-dev-kit)**.
 
 ---
 
-## 🧠 Arsitektur & Cara Kerja
+## 🧠 Architecture & How It Works
 
 ```mermaid
 flowchart TD
-    U["💬 Prompt Developer\n(Prompt Singkat, Debugging, atau PRD Lengkap)"] --> R["🛡️ Always-On Global Rules\n(rules/AGENTS.md)"]
+    U["💬 Developer Prompt\n(Short Vibe Prompt, Bug Report, or Full PRD)"] --> R["🛡️ Always-On Global Rules\n(rules/AGENTS.md)"]
 
-    R -->|"1. Environment Guard"| W["🪟 Cross-Platform & Windows Guard\n• Auto npm.cmd di PowerShell\n• Deteksi File Konflik Cloud Sync\n• Deteksi Python Stdlib Shadowing"]
-    R -->|"2. Context Compression"| TK["✂️ Token Killer CLI Proxy\n• Pangkas Token Terminal 60%-90%\n• Telemetry Penghematan Token"]
-    R -->|"3. Code Quality"| PT["🐴 Ponytail Senior Mindset\n• The Ladder & Prinsip YAGNI\n• Trace Real Execution Path"]
+    R -->|"1. Environment Guard"| W["🪟 Cross-Platform & Windows Guard\n• Auto npm.cmd on PowerShell\n• Cloud-Sync Conflict Detection\n• Python Stdlib Shadowing Check"]
+    R -->|"2. Context Compression"| TK["✂️ Token Killer CLI Proxy\n• 60%-90% Terminal Token Reduction\n• Cumulative Token Gain Telemetry"]
+    R -->|"3. Code Quality"| PT["🐴 Ponytail Senior Mindset\n• The Ladder & YAGNI Principle\n• Trace Real Execution Paths"]
 
-    U -->|"Progressive Disclosure\n(Dimuat Otomatis Sesuai Tugas)"| S["🧰 8 Specialized Skills + CLI Scripts & Templates"]
+    U -->|"Progressive Disclosure\n(Loaded On-Demand per Task)"| S["🧰 8 Specialized Skills + CLI Scripts & Templates"]
 
     S --> S1["1. token-killer-cli\n(tk.ps1 + tk.sh + tk stats)"]
     S --> S2["2. ponytail-senior-discipline\n(review / audit / debt)"]
@@ -102,29 +103,30 @@ flowchart TD
 
 ---
 
-## 🛠️ Daftar Lengkap 8 Skill & Tools Bawaan
+## 🛠️ The 8 Bundled Skills & Executable Tools
 
-Seluruh skill menggunakan mekanisme **Progressive Disclosure** — tidak memakan token konteks di awal, dan hanya dimuat penuh ketika tugas kamu membutuhkannya.
+All skills use Antigravity's **Progressive Disclosure** — consuming zero context tokens at idle and loading their full instructions only when relevant to your task.
 
 ---
 
-### 1. ✂️ `token-killer-cli` — Kompresor Token Terminal 60%–90% (Ala RTK)
-- **Panduan Skill:** [`skills/token-killer-cli/SKILL.md`](./skills/token-killer-cli/SKILL.md)
-- **CLI Scripts:** [`scripts/tk.ps1`](./skills/token-killer-cli/scripts/tk.ps1) (Windows PowerShell) & [`scripts/tk.sh`](./skills/token-killer-cli/scripts/tk.sh) (Bash)
-- **Fungsi Utama:**
-  - Memangkas output terminal bertele-tele, membuang kode warna ANSI, memblokir folder raksasa (`node_modules`, `.git`, `.next`, `dist`, `vendor`, `.wrangler`), dan mencatat statistik penghematan token.
-- **Contoh Pemakaian & Output `tk.ps1 stats`:**
+### 1. ✂️ `token-killer-cli` — 60%–90% Terminal Token Compressor (RTK-Style)
+- **Skill Guide:** [`skills/token-killer-cli/SKILL.md`](./skills/token-killer-cli/SKILL.md)
+- **CLI Executables:** [`scripts/tk.ps1`](./skills/token-killer-cli/scripts/tk.ps1) (Windows PowerShell) & [`scripts/tk.sh`](./skills/token-killer-cli/scripts/tk.sh) (macOS / Linux Bash)
+- **Key Capabilities:**
+  - Inspired by **RTK (Rust Token Killer)** with zero Rust compilation required.
+  - Strips ANSI escape codes, collapses passing test output, blocks heavy directories (`node_modules`, `.git`, `.next`, `dist`, `vendor`, `.wrangler`), extracts compiler/runtime error lines, and tracks cumulative token savings.
+- **Example Usage & Telemetry Output:**
   ```powershell
-  # 1. Tampilkan pohon proyek yang bersih & hemat token
+  # 1. Clean, token-efficient workspace directory summary
   powershell -ExecutionPolicy Bypass -File .\skills\token-killer-cli\scripts\tk.ps1 tree .
 
-  # 2. Jalankan build/linter dengan kompresi log otomatis
+  # 2. Run any build or linter with automatic output compression
   powershell -ExecutionPolicy Bypass -File .\skills\token-killer-cli\scripts\tk.ps1 run "npm.cmd run build"
 
-  # 3. Jalankan test suite (melipat test PASS, hanya menampilkan detail jika ada yang FAIL)
+  # 3. Run test suites (collapses passing tests; prints full trace ONLY on failures)
   powershell -ExecutionPolicy Bypass -File .\skills\token-killer-cli\scripts\tk.ps1 test "npm.cmd test"
 
-  # 4. Cek total token yang berhasil dihemat (seperti `rtk gain`)
+  # 4. Check cumulative token savings (similar to `rtk gain`)
   powershell -ExecutionPolicy Bypass -File .\skills\token-killer-cli\scripts\tk.ps1 stats
   ```
   ```text
@@ -140,140 +142,140 @@ Seluruh skill menggunakan mekanisme **Progressive Disclosure** — tidak memakan
 
 ---
 
-### 2. 🐴 `ponytail-senior-discipline` — Disiplin Senior Dev & Anti-Bloat
-- **Panduan Skill:** [`skills/ponytail-senior-discipline/SKILL.md`](./skills/ponytail-senior-discipline/SKILL.md)
-- **Fungsi Utama:**
-  - Menerapkan prinsip **The Ladder & YAGNI** (*Config/CSS -> Standard Library -> Pola Repo Saat Ini*) agar AI tidak menulis kode *bloatware*.
-  - Menyediakan **3 Mode Audit** yang bisa dipanggil lewat chat:
-    - **`ponytail-review`**: Review diff/file aktif secara tajam untuk mencari `[BUG]`, `[SECURITY]`, `[BLOAT]`, dan `[NIT]`.
-    - **`ponytail-audit`**: Memindai *God files* (>800 baris), dependency mubazir di `package.json`, dan celah *error handling*.
-    - **`ponytail-debt`**: Memanen seluruh `TODO`, `FIXME`, placeholder API key, dan fitur tombol yang masih dummy ke dalam tabel **Technical Debt Ledger**.
-- **Contoh Prompt Pemicu:**
-  > *"jalankan ponytail-review dan ponytail-debt di projek ini buat ngecek bug, bloat, dan utang teknis"*
+### 2. 🐴 `ponytail-senior-discipline` — Lazy Senior Developer & Anti-Bloat
+- **Skill Guide:** [`skills/ponytail-senior-discipline/SKILL.md`](./skills/ponytail-senior-discipline/SKILL.md)
+- **Key Capabilities:**
+  - Enforces **The Ladder & YAGNI** (*Config/CSS -> Standard Library -> Existing Repo Pattern*) so the agent stops at the simplest correct solution instead of over-engineering.
+  - Provides **3 On-Demand Audit Modes**:
+    - **`ponytail-review`**: Reviews current diffs/files like a senior engineer looking for `[BUG]`, `[SECURITY]`, `[BLOAT]`, and `[NIT]`.
+    - **`ponytail-audit`**: Scans the codebase for *God files* (>800 lines), redundant dependencies in `package.json`, and missing error boundaries.
+    - **`ponytail-debt`**: Harvests all `TODO`, `FIXME`, placeholder API keys, and mock UI buttons into an actionable **Technical Debt Ledger**.
+- **Sample Trigger Prompt:**
+  > *"Run ponytail-review and ponytail-debt on this repository to surface bugs, code bloat, and unfinished TODOs."*
 
 ---
 
 ### 3. 🩺 `clarify-and-project-audit` — Clarify-First & Automated Project Doctor
-- **Panduan Skill:** [`skills/clarify-and-project-audit/SKILL.md`](./skills/clarify-and-project-audit/SKILL.md)
-- **Script Scanner:** [`scripts/project-doctor.mjs`](./skills/clarify-and-project-audit/scripts/project-doctor.mjs)
-- **Fungsi Utama:**
-  - Menangani prompt santai/terbuka (*"yang ini ada yang perlu ditambahin ga"*, *"kasih rekomendasi perbaikan dan fitur biar ga pusing"*, *"gimana cara jalaninnya"*, *"benerin yang salah"*, *"what should I add next?"*).
-  - Menjalankan **`node project-doctor.mjs .`** untuk mendeteksi:
-    1. Konflik file Cloud Sync (OneDrive `*-Legion`, `*-<Hostname>`, Google Drive `* (1).*`, Dropbox `*-conflict*`).
-    2. File Python yang menimpa modul bawaan (*stdlib shadowing* seperti `math.py`, `random.py`, `json.py`).
-    3. API key yang tidak sengaja ter-*hardcode* di kode sumber (`gsk_`, `AIzaSy`, `EAA`, `sk-`).
-    4. Kelengkapan `.env`, `node_modules/`, dan `vendor/`.
-  - Menyediakan prosedur **UI-Only Preview Mode** (membuat preview Vite dengan data dummy ketika user ingin melihat tampilan web full-stack tanpa menginstal MySQL/PHP).
+- **Skill Guide:** [`skills/clarify-and-project-audit/SKILL.md`](./skills/clarify-and-project-audit/SKILL.md)
+- **Diagnostic Script:** [`scripts/project-doctor.mjs`](./skills/clarify-and-project-audit/scripts/project-doctor.mjs)
+- **Key Capabilities:**
+  - Translates short, open-ended prompts (in English or Indonesian: *"what should I add next?"*, *"fix this"*, *"how do I run this?"*, *"yang ini ada yang perlu ditambahin ga?"*) into a structured engineering diagnosis.
+  - Runs **`node project-doctor.mjs .`** (zero dependencies) to automatically detect:
+    1. Cloud-sync conflict duplicates (OneDrive `*-Legion`, `*-<Hostname>`, Google Drive `* (1).*`, Dropbox `*-conflict*`).
+    2. Python standard library shadowing files (`math.py`, `random.py`, `json.py`, `datetime.py`).
+    3. Accidentally hardcoded API keys (`gsk_`, `AIzaSy`, `EAA`, `sk-`).
+    4. Missing `.env`, `node_modules/`, or `vendor/` setup steps.
+  - Includes a **UI-Only Preview Mode** workflow that builds a standalone Vite preview harness using mock data when you want to preview a full-stack app's UI without installing MySQL or PHP.
 
 ---
 
-### 4. 📋 `prd-architect-and-execution` — Auditor Kontradiksi PRD & Builder
-- **Panduan Skill:** [`skills/prd-architect-and-execution/SKILL.md`](./skills/prd-architect-and-execution/SKILL.md)
-- **Fungsi Utama:**
-  - **Mode Audit PRD (*"Baca PRD.md dulu, kalau ada yang keliru lapor jangan dulu diperbaiki"*)**: Mengecek 6 celah arsitektur umum di PRD (lokasi API key BYOK vs Server Endpoint, konsistensi mode AI vs Rule-Based offline, alur state antar-langkah wizard, akses ekspor Guest vs Login, dan kompatibilitas Cloudflare Pages Edge vs library Node native).
-  - **Mode Pembuatan & Eksekusi PRD**: Mengubah ide kasar menjadi `PRD.md` terstruktur atau mengeksekusi PRD lengkap dengan script generator aset PNG/SVG lokal (tanpa dependensi eksternal).
+### 4. 📋 `prd-architect-and-execution` — PRD Contradiction Auditor & Phased Builder
+- **Skill Guide:** [`skills/prd-architect-and-execution/SKILL.md`](./skills/prd-architect-and-execution/SKILL.md)
+- **Key Capabilities:**
+  - **Pre-Code PRD Audit Mode**: Audits `PRD.md` against 6 common architectural contradictions (BYOK client-side keys vs. server endpoints, AI mode vs. Rule-Based offline fallback, multi-step wizard state flow, Guest export vs. Auth database requirements, and Cloudflare Pages Edge runtime vs. native Node modules) and **reports findings before modifying code**.
+  - **PRD Drafting & Execution Modes**: Converts rough product ideas into structured, phased PRDs or executes complete PRDs with zero-dependency local PNG/SVG asset generators.
 
 ---
 
-### 5. ⚡ `dual-ai-groq-gemini` — Multi-Provider AI (Groq Primary + Gemini Fallback)
-- **Panduan Skill:** [`skills/dual-ai-groq-gemini/SKILL.md`](./skills/dual-ai-groq-gemini/SKILL.md)
-- **Template Kode Siap Pakai:**
+### 5. ⚡ `dual-ai-groq-gemini` — Multi-Provider AI (Groq Primary + Gemini Failover)
+- **Skill Guide:** [`skills/dual-ai-groq-gemini/SKILL.md`](./skills/dual-ai-groq-gemini/SKILL.md)
+- **Drop-In Code Templates:**
   - Node.js / ESM: [`templates/DualAIService.js`](./skills/dual-ai-groq-gemini/templates/DualAIService.js)
   - Python (`openai` SDK): [`templates/dual_ai.py`](./skills/dual-ai-groq-gemini/templates/dual_ai.py)
-- **Fungsi Utama:**
-  - Mengutamakan **Groq** (`llama-3.1-8b-instant` / `llama-3.3-70b-versatile`) untuk respons super cepat (~0.3–1 detik) dan **otomatis pindah (*auto-failover*) ke Google Gemini** (`gemini-2.5-flash`) dengan `withTimeout` jika Groq terkena limit/timeout/error.
-  - Mendukung **BYOK (`localStorage`)** + **Rule-Based / Offline Demo Fallback** agar aplikasi web tetap berjalan 100% walau tanpa API key.
+- **Key Capabilities:**
+  - Routes requests to **Groq** (`llama-3.1-8b-instant` / `llama-3.3-70b-versatile`) for sub-second responses (~0.3–1s) and **automatically fails over to Google Gemini** (`gemini-2.5-flash`) via `withTimeout` (`Promise.race`) on rate limits, timeouts, or missing keys.
+  - Includes universal OpenAI-compatible `.env` presets (Groq, Gemini, OpenRouter, local Ollama) plus **BYOK (`localStorage`) + Rule-Based/Demo offline fallback**.
 
 ---
 
-### 6. 💬 `whatsapp-bot-umkm-guardrails` — Bot WA CS Toko/UMKM + 2-Lapis Guardrails
-- **Panduan Skill:** [`skills/whatsapp-bot-umkm-guardrails/SKILL.md`](./skills/whatsapp-bot-umkm-guardrails/SKILL.md)
-- **Template Kode Siap Pakai:** [`templates/guardrails-template.js`](./skills/whatsapp-bot-umkm-guardrails/templates/guardrails-template.js)
-- **Fungsi Utama:**
-  - Blueprint pembuatan Bot WhatsApp CS usaha (Konter & Service HP, Toko Online, Kafe/F&B, Klinik) baik dengan **`@whiskeysockets/baileys`** (QR lokal tanpa Chrome) maupun **Meta WhatsApp Cloud API (`v25.0` Express Webhook)**.
-  - **2-Lapis Pembatas Topik (Strict Topic Guardrails)**:
-    1. *Lapis 1 (0-Token Pre-Filter)*: Menangani `/menu` & `/reset` secara instan, cooldown anti-spam per nomor, blokir *prompt injection/jailbreak*, dan blokir topik luar jalur (coding, PR sekolah, resep masakan, politik) tanpa memakan kuota AI.
-    2. *Lapis 2 (Grounded System Prompt)*: Menjawab ketat sesuai katalog toko, dilarang mengarang harga, dan menolak pertanyaan di luar jalur dengan sopan.
+### 6. 💬 `whatsapp-bot-umkm-guardrails` — WhatsApp CS Bot + 2-Layer Topic Guardrails
+- **Skill Guide:** [`skills/whatsapp-bot-umkm-guardrails/SKILL.md`](./skills/whatsapp-bot-umkm-guardrails/SKILL.md)
+- **Drop-In Code Template:** [`templates/guardrails-template.js`](./skills/whatsapp-bot-umkm-guardrails/templates/guardrails-template.js)
+- **Key Capabilities:**
+  - Production blueprint for business/store/SME WhatsApp Customer Service bots supporting both **`@whiskeysockets/baileys`** (lightweight QR WebSocket, no Chrome) and **Meta WhatsApp Cloud API (`v25.0` Express Webhook)**.
+  - **Strict 2-Layer Topic Guardrails**:
+    1. *Layer 1 (0-Token Pre-Filter)*: Instant `/menu` & `/reset` commands, per-user anti-spam cooldown, bilingual prompt-injection/jailbreak blocker, and off-topic regex blocker (homework, coding, recipes, politics) consuming **0 AI tokens**.
+    2. *Layer 2 (Grounded System Prompt)*: Answers strictly from the business catalog, never hallucinates prices, and politely deflects out-of-scope inquiries.
 
 ---
 
-### 7. 👁️ `local-vision-mediapipe-builder` — MediaPipe Lokal, Chrome MV3 & KNN Auditor
-- **Panduan Skill:** [`skills/local-vision-mediapipe-builder/SKILL.md`](./skills/local-vision-mediapipe-builder/SKILL.md)
-- **Script Evaluator:** [`scripts/evaluate-knn-dataset.mjs`](./skills/local-vision-mediapipe-builder/scripts/evaluate-knn-dataset.mjs)
-- **Fungsi Utama:**
-  - Arsitektur aplikasi Computer Vision 100% lokal (Chrome Extension Manifest V3, Web Photobooth AR Canvas, dan Python Desktop CustomTkinter).
-  - Mencakup rumus normalisasi 21 titik tangan (63-D translation & scale invariant), *distance-weighted KNN* (<5ms) + `StabilityBuffer` anti-kedip, bundling Vite IIFE + Shadow DOM untuk Chrome MV3, serta skrip **Audit Kesehatan Dataset & Akurasi LOOCV (`evaluate-knn-dataset.mjs`)**.
+### 7. 👁️ `local-vision-mediapipe-builder` — Local MediaPipe, Chrome MV3 & KNN Auditor
+- **Skill Guide:** [`skills/local-vision-mediapipe-builder/SKILL.md`](./skills/local-vision-mediapipe-builder/SKILL.md)
+- **Dataset Evaluator Script:** [`scripts/evaluate-knn-dataset.mjs`](./skills/local-vision-mediapipe-builder/scripts/evaluate-knn-dataset.mjs)
+- **Key Capabilities:**
+  - Playbook for 100% client-side, zero-server Computer Vision apps (Chrome Extension Manifest V3, Web Photobooth AR Face Canvas, and Python CustomTkinter Always-on-Top desktop apps).
+  - Covers translation- & scale-invariant 21-point hand landmark normalization (63-D vector), sub-5ms distance-weighted KNN + `StabilityBuffer` frame consensus, Vite self-contained IIFE bundling + Shadow DOM isolation for Chrome MV3, and an automated **LOOCV dataset accuracy & confusion-pair evaluator (`evaluate-knn-dataset.mjs`)**.
 
 ---
 
-### 8. 📖 `readme-showcase-generator` — Generator README Portofolio Kelas Atas
-- **Panduan Skill:** [`skills/readme-showcase-generator/SKILL.md`](./skills/readme-showcase-generator/SKILL.md)
-- **Fungsi Utama:**
-  - Menyusun `README.md` berstandar *open-source showcase* lengkap dengan Hero Badges, Highlight Fitur Berikon, Diagram Arsitektur `mermaid`, Tabel Tech Stack, Pohon Direktori, Panduan Setup ramah Windows (`npm.cmd`), dan **Deteksi Author Otomatis** dari `git config` / `package.json`.
+### 8. 📖 `readme-showcase-generator` — Flagship Portfolio & Open-Source README Builder
+- **Skill Guide:** [`skills/readme-showcase-generator/SKILL.md`](./skills/readme-showcase-generator/SKILL.md)
+- **Key Capabilities:**
+  - Generates showcase-grade `README.md` documentation with Hero Badges, Mermaid Architecture Diagrams, Tech Stack tables, annotated directory trees, Windows-friendly setup commands (`npm.cmd`), and **Dynamic Author Detection** (automatically reads `git config` / `package.json` so it works seamlessly for any developer).
 
 ---
 
-## 📂 Struktur Repositori
+## 📂 Repository Structure
 
 ```text
 antigravity-dev-kit/
-├── plugin.json                                           # Manifest resmi plugin Antigravity (v2.0.0)
-├── install.ps1                                           # 1-Click Installer untuk Windows PowerShell
-├── install.sh                                            # 1-Click Installer untuk macOS / Linux / Git Bash
-├── .gitignore                                            # Konfigurasi file yang diabaikan Git
-├── LICENSE                                               # Lisensi Open-Source MIT
-├── README.md                                             # Dokumentasi utama (file ini)
+├── plugin.json                                           # Antigravity Plugin Manifest (v2.0.0)
+├── install.ps1                                           # 1-Click Installer for Windows PowerShell
+├── install.sh                                            # 1-Click Installer for macOS / Linux / Git Bash
+├── .gitignore                                            # Git ignore rules
+├── LICENSE                                               # MIT Open-Source License
+├── README.md                                             # Master Showcase Documentation (this file)
 ├── assets/
-│   └── logo.svg                                          # Logo vektor plugin
+│   └── logo.svg                                          # High-contrast vector plugin emblem
 ├── rules/
-│   └── AGENTS.md                                         # Aturan global yang selalu aktif (Always-On)
+│   └── AGENTS.md                                         # Always-On Global Engineering & RTK/Ponytail Rules
 └── skills/
     ├── clarify-and-project-audit/
     │   ├── SKILL.md                                      # Skill 1: Bilingual Clarify-First & UI-Preview
     │   └── scripts/
-    │       └── project-doctor.mjs                        # Scanner kesehatan repo & konflik file otomatis
+    │       └── project-doctor.mjs                        # Zero-dep repo health & conflict scanner
     ├── prd-architect-and-execution/
     │   └── SKILL.md                                      # Skill 2: 6-Point PRD Auditor & Phased Execution
     ├── dual-ai-groq-gemini/
-    │   ├── SKILL.md                                      # Skill 3: Arsitektur Multi-Provider AI Failover
+    │   ├── SKILL.md                                      # Skill 3: Multi-Provider AI Failover architecture
     │   └── templates/
-    │       ├── DualAIService.js                          # Template Node.js Groq + Gemini failover
-    │       └── dual_ai.py                                # Template Python OpenAI-compatible failover
+    │       ├── DualAIService.js                          # Drop-in Node.js Groq + Gemini failover class
+    │       └── dual_ai.py                                # Drop-in Python OpenAI-compatible failover client
     ├── whatsapp-bot-umkm-guardrails/
-    │   ├── SKILL.md                                      # Skill 4: Blueprint Bot WA Baileys & Meta Cloud API
+    │   ├── SKILL.md                                      # Skill 4: Baileys & Meta Cloud API Bot blueprint
     │   └── templates/
-    │       └── guardrails-template.js                    # Template filter 2-lapis anti-jailbreak & off-topic
+    │       └── guardrails-template.js                    # Reusable 2-layer topic & anti-jailbreak filter
     ├── local-vision-mediapipe-builder/
-    │   ├── SKILL.md                                      # Skill 5: Panduan MediaPipe Lokal, AR & Chrome MV3
+    │   ├── SKILL.md                                      # Skill 5: Local MediaPipe, AR Canvas & Chrome MV3
     │   └── scripts/
-    │       └── evaluate-knn-dataset.mjs                  # Evaluator akurasi LOOCV & kesehatan dataset KNN
+    │       └── evaluate-knn-dataset.mjs                  # Standalone LOOCV accuracy & dataset health auditor
     ├── token-killer-cli/
-    │   ├── SKILL.md                                      # Skill 6: Panduan Penghemat Token Terminal 60-90%
+    │   ├── SKILL.md                                      # Skill 6: 60%-90% Terminal Token Compression guide
     │   └── scripts/
-    │       ├── tk.ps1                                    # Kompresor CLI PowerShell + Token Gain Telemetry
-    │       └── tk.sh                                     # Kompresor CLI Bash untuk macOS / Linux
+    │       ├── tk.ps1                                    # PowerShell compressor + token gain telemetry
+    │       └── tk.sh                                     # Bash compressor for macOS / Linux
     ├── ponytail-senior-discipline/
-    │   └── SKILL.md                                      # Skill 7: Disiplin The Ladder, YAGNI & Senior Review
+    │   └── SKILL.md                                      # Skill 7: The Ladder, YAGNI & Senior Code Review
     └── readme-showcase-generator/
-        └── SKILL.md                                      # Skill 8: Generator README Showcase Dinamis
+        └── SKILL.md                                      # Skill 8: Showcase README builder with dynamic author
 ```
 
 ---
 
-## 👨‍💻 Pengembang & Kontribusi
+## 👨‍💻 Author & Contributing
 
-Dibuat dan dikembangkan oleh **Muhammad Farrel (Noel)**  
-*Mahasiswa S1 Teknik Informatika — Universitas Siliwangi (UNSIL)*
+Created and maintained by **Muhammad Farrel (Noel)**  
+*Undergraduate Informatics Engineering Student — Universitas Siliwangi (UNSIL)*
 
-- 🌐 **Website Portofolio:** [nnoel.my.id](https://nnoel.my.id/) • [nnoeel.github.io](https://nnoeel.github.io/)
+- 🌐 **Portfolio Website:** [nnoel.my.id](https://nnoel.my.id/) • [nnoeel.github.io](https://nnoeel.github.io/)
 - 💻 **GitHub:** [@NnoeeL](https://github.com/NnoeeL)
 - 📸 **Instagram:** [@nnoelfr](https://www.instagram.com/nnoelfr/)
 - 🎵 **TikTok:** [@nno3el](https://www.tiktok.com/@nno3el)
 
-Kontribusi, *Issue*, dan *Pull Request* sangat terbuka! Jika plugin atau skill ini membantu menghemat token dan mempercepat kodinganmu, jangan lupa berikan **⭐ Star** pada repositori ini.
+Contributions, issues, and feature requests are welcome! If this plugin saves you tokens and speeds up your workflow, please give this repository a **⭐ Star** on GitHub.
 
 ---
 
 <div align="center">
-  <sub>Dirilis di bawah <a href="./LICENSE">Lisensi MIT</a> • © 2026 Muhammad Farrel (Noel)</sub>
+  <sub>Released under the <a href="./LICENSE">MIT License</a> • © 2026 Muhammad Farrel (Noel)</sub>
 </div>
